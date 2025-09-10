@@ -1,0 +1,1231 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2024-04-24">
+    <creator>NetworkX 3.1</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="in_degree" type="double" />
+      <attribute id="1" title="out_degree" type="double" />
+      <attribute id="2" title="timeset" type="string" />
+      <attribute id="3" title="GDP" type="double" />
+      <attribute id="4" title="commodity output" type="double" />
+      <attribute id="5" title="value added" type="double" />
+      <attribute id="6" title="industry output" type="double" />
+      <attribute id="7" title="pagerank" type="double" />
+      <attribute id="8" title="katz" type="double" />
+      <attribute id="9" title="hub" type="double" />
+      <attribute id="10" title="authority" type="double" />
+      <attribute id="11" title="community" type="long" />
+    </attributes>
+    <nodes>
+      <node id="Farms" label="Farms">
+        <attvalues>
+          <attvalue for="0" value="2.3797540000000006" />
+          <attvalue for="1" value="2.111369699999999" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="68608.0" />
+          <attvalue for="4" value="391190.0" />
+          <attvalue for="5" value="139228.0" />
+          <attvalue for="6" value="396102.0" />
+          <attvalue for="7" value="0.011494435111177077" />
+          <attvalue for="8" value="0.12486867959921785" />
+          <attvalue for="9" value="0.021491855604412288" />
+          <attvalue for="10" value="0.021943571013610816" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Forestry, fishing, and related activities" label="Forestry, fishing, and related activities">
+        <attvalues>
+          <attvalue for="0" value="1.5317581999999998" />
+          <attvalue for="1" value="1.5662388999999999" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="-4397.0" />
+          <attvalue for="4" value="60282.0" />
+          <attvalue for="5" value="38225.0" />
+          <attvalue for="6" value="54065.0" />
+          <attvalue for="7" value="0.008361700041987555" />
+          <attvalue for="8" value="0.1133505656542642" />
+          <attvalue for="9" value="0.008477406538616061" />
+          <attvalue for="10" value="0.008152807211892687" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Oil and gas extraction" label="Oil and gas extraction">
+        <attvalues>
+          <attvalue for="0" value="1.7009817000000005" />
+          <attvalue for="1" value="2.7978196000000004" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="-119298.0" />
+          <attvalue for="4" value="212664.0" />
+          <attvalue for="5" value="147752.0" />
+          <attvalue for="6" value="238092.0" />
+          <attvalue for="7" value="0.006600376809632614" />
+          <attvalue for="8" value="0.115591483751938" />
+          <attvalue for="9" value="0.022369752854201706" />
+          <attvalue for="10" value="0.014694543965986767" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Mining, except oil and gas" label="Mining, except oil and gas">
+        <attvalues>
+          <attvalue for="0" value="2.1371947000000002" />
+          <attvalue for="1" value="1.5895564000000002" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="9886.0" />
+          <attvalue for="4" value="84476.0" />
+          <attvalue for="5" value="36970.0" />
+          <attvalue for="6" value="86384.0" />
+          <attvalue for="7" value="0.01310546669864531" />
+          <attvalue for="8" value="0.12145374408074464" />
+          <attvalue for="9" value="0.01256539979839718" />
+          <attvalue for="10" value="0.015009323890262511" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Support activities for mining" label="Support activities for mining">
+        <attvalues>
+          <attvalue for="0" value="1.9005551000000003" />
+          <attvalue for="1" value="1.1975223" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="101776.0" />
+          <attvalue for="4" value="118270.0" />
+          <attvalue for="5" value="63358.0" />
+          <attvalue for="6" value="118593.0" />
+          <attvalue for="7" value="0.017261047389780845" />
+          <attvalue for="8" value="0.1182665359597344" />
+          <attvalue for="9" value="0.0067679241821180834" />
+          <attvalue for="10" value="0.010802359141554092" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Utilities" label="Utilities">
+        <attvalues>
+          <attvalue for="0" value="1.6241058000000004" />
+          <attvalue for="1" value="2.2678386000000015" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="266995.0" />
+          <attvalue for="4" value="616943.0" />
+          <attvalue for="5" value="306554.0" />
+          <attvalue for="6" value="466209.0" />
+          <attvalue for="7" value="0.006441313560622835" />
+          <attvalue for="8" value="0.11454557638237045" />
+          <attvalue for="9" value="0.015211039473502353" />
+          <attvalue for="10" value="0.011129251191164431" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Construction" label="Construction">
+        <attvalues>
+          <attvalue for="0" value="1.9087132000000004" />
+          <attvalue for="1" value="1.9779632999999994" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="1375090.0" />
+          <attvalue for="4" value="1669683.0" />
+          <attvalue for="5" value="926910.0" />
+          <attvalue for="6" value="1669683.0" />
+          <attvalue for="7" value="0.010110602572122008" />
+          <attvalue for="8" value="0.11848781207156471" />
+          <attvalue for="9" value="0.013411541412787725" />
+          <attvalue for="10" value="0.013553545525282847" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Wood products" label="Wood products">
+        <attvalues>
+          <attvalue for="0" value="2.4148798999999985" />
+          <attvalue for="1" value="1.8096356000000002" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="-5412.0" />
+          <attvalue for="4" value="107094.0" />
+          <attvalue for="5" value="34061.0" />
+          <attvalue for="6" value="106785.0" />
+          <attvalue for="7" value="0.015122820589533152" />
+          <attvalue for="8" value="0.12527786494744667" />
+          <attvalue for="9" value="0.016147871925114528" />
+          <attvalue for="10" value="0.01881635921720585" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Nonmetallic mineral products" label="Nonmetallic mineral products">
+        <attvalues>
+          <attvalue for="0" value="2.1072184" />
+          <attvalue for="1" value="1.5123777999999999" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="-5476.0" />
+          <attvalue for="4" value="124976.0" />
+          <attvalue for="5" value="56200.0" />
+          <attvalue for="6" value="124644.0" />
+          <attvalue for="7" value="0.015189172880436514" />
+          <attvalue for="8" value="0.1210926491629776" />
+          <attvalue for="9" value="0.010809116224301264" />
+          <attvalue for="10" value="0.013767551662729331" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Primary metals" label="Primary metals">
+        <attvalues>
+          <attvalue for="0" value="2.638047099999999" />
+          <attvalue for="1" value="3.410633100000001" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="-48055.0" />
+          <attvalue for="4" value="220363.0" />
+          <attvalue for="5" value="58176.0" />
+          <attvalue for="6" value="220960.0" />
+          <attvalue for="7" value="0.010136274825916617" />
+          <attvalue for="8" value="0.12850011503016073" />
+          <attvalue for="9" value="0.042309310717399885" />
+          <attvalue for="10" value="0.034124517520470195" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Fabricated metal products" label="Fabricated metal products">
+        <attvalues>
+          <attvalue for="0" value="2.3231246" />
+          <attvalue for="1" value="2.976438500000001" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="-2234.0" />
+          <attvalue for="4" value="330893.0" />
+          <attvalue for="5" value="136422.0" />
+          <attvalue for="6" value="336607.0" />
+          <attvalue for="7" value="0.008358833153992466" />
+          <attvalue for="8" value="0.1242599021044167" />
+          <attvalue for="9" value="0.03078711686156198" />
+          <attvalue for="10" value="0.02686959505898084" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Machinery" label="Machinery">
+        <attvalues>
+          <attvalue for="0" value="2.355857900000001" />
+          <attvalue for="1" value="1.9054322999999997" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="193004.0" />
+          <attvalue for="4" value="366209.0" />
+          <attvalue for="5" value="137242.0" />
+          <attvalue for="6" value="365286.0" />
+          <attvalue for="7" value="0.011940880488845552" />
+          <attvalue for="8" value="0.12465351608124406" />
+          <attvalue for="9" value="0.018212054564996326" />
+          <attvalue for="10" value="0.021388639711493004" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Computer and electronic products" label="Computer and electronic products">
+        <attvalues>
+          <attvalue for="0" value="1.553554400000001" />
+          <attvalue for="1" value="2.0139888000000004" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="77174.0" />
+          <attvalue for="4" value="302748.0" />
+          <attvalue for="5" value="211680.0" />
+          <attvalue for="6" value="301947.0" />
+          <attvalue for="7" value="0.006372036142821171" />
+          <attvalue for="8" value="0.11367547414301381" />
+          <attvalue for="9" value="0.012687588466116704" />
+          <attvalue for="10" value="0.010170177641949356" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Electrical equipment, appliances, and components" label="Electrical equipment, appliances, and components">
+        <attvalues>
+          <attvalue for="0" value="2.197417200000001" />
+          <attvalue for="1" value="1.4764803000000002" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="9692.0" />
+          <attvalue for="4" value="120395.0" />
+          <attvalue for="5" value="53565.0" />
+          <attvalue for="6" value="119205.0" />
+          <attvalue for="7" value="0.01425244863517161" />
+          <attvalue for="8" value="0.12251360126625996" />
+          <attvalue for="9" value="0.012689549850781244" />
+          <attvalue for="10" value="0.018047445569852813" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Motor vehicles, bodies and trailers, and parts" label="Motor vehicles, bodies and trailers, and parts">
+        <attvalues>
+          <attvalue for="0" value="2.7743111999999983" />
+          <attvalue for="1" value="2.4297929999999996" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="265288.0" />
+          <attvalue for="4" value="577360.0" />
+          <attvalue for="5" value="147258.0" />
+          <attvalue for="6" value="578223.0" />
+          <attvalue for="7" value="0.012821073548906091" />
+          <attvalue for="8" value="0.1306472282022705" />
+          <attvalue for="9" value="0.028837178282434355" />
+          <attvalue for="10" value="0.03056685187399647" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Other transportation equipment" label="Other transportation equipment">
+        <attvalues>
+          <attvalue for="0" value="2.1788015999999994" />
+          <attvalue for="1" value="1.4832646000000012" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="193494.0" />
+          <attvalue for="4" value="312655.0" />
+          <attvalue for="5" value="133833.0" />
+          <attvalue for="6" value="313783.0" />
+          <attvalue for="7" value="0.01699564209968691" />
+          <attvalue for="8" value="0.12213746973825548" />
+          <attvalue for="9" value="0.010185061776271582" />
+          <attvalue for="10" value="0.014500264041026016" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Furniture and related products" label="Furniture and related products">
+        <attvalues>
+          <attvalue for="0" value="2.3755847000000005" />
+          <attvalue for="1" value="1.1206674000000005" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="42849.0" />
+          <attvalue for="4" value="74027.0" />
+          <attvalue for="5" value="27375.0" />
+          <attvalue for="6" value="74521.0" />
+          <attvalue for="7" value="0.03355439946259686" />
+          <attvalue for="8" value="0.12487852754170618" />
+          <attvalue for="9" value="0.009486752348501904" />
+          <attvalue for="10" value="0.017553918091823113" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Miscellaneous manufacturing" label="Miscellaneous manufacturing">
+        <attvalues>
+          <attvalue for="0" value="1.9984313000000014" />
+          <attvalue for="1" value="1.2126492" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="70465.0" />
+          <attvalue for="4" value="144409.0" />
+          <attvalue for="5" value="74965.0" />
+          <attvalue for="6" value="146314.0" />
+          <attvalue for="7" value="0.019034876729195203" />
+          <attvalue for="8" value="0.11970028611669892" />
+          <attvalue for="9" value="0.007959435225189973" />
+          <attvalue for="10" value="0.013495129559118144" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Food and beverage and tobacco products" label="Food and beverage and tobacco products">
+        <attvalues>
+          <attvalue for="0" value="2.6219427000000004" />
+          <attvalue for="1" value="2.0090681" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="560579.0" />
+          <attvalue for="4" value="958978.0" />
+          <attvalue for="5" value="270192.0" />
+          <attvalue for="6" value="952413.0" />
+          <attvalue for="7" value="0.014283438467478675" />
+          <attvalue for="8" value="0.12832479765205987" />
+          <attvalue for="9" value="0.0189685366911409" />
+          <attvalue for="10" value="0.022755725815996452" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Textile mills and textile product mills" label="Textile mills and textile product mills">
+        <attvalues>
+          <attvalue for="0" value="2.4319744000000014" />
+          <attvalue for="1" value="1.5843275999999997" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="-378.0" />
+          <attvalue for="4" value="45804.0" />
+          <attvalue for="5" value="16643.0" />
+          <attvalue for="6" value="48837.0" />
+          <attvalue for="7" value="0.014815564903026645" />
+          <attvalue for="8" value="0.12562467474451897" />
+          <attvalue for="9" value="0.01589510782313419" />
+          <attvalue for="10" value="0.022595243360344533" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Apparel and leather and allied products" label="Apparel and leather and allied products">
+        <attvalues>
+          <attvalue for="0" value="1.8110712999999992" />
+          <attvalue for="1" value="1.1136293999999989" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="5678.0" />
+          <attvalue for="4" value="16549.0" />
+          <attvalue for="5" value="9528.0" />
+          <attvalue for="6" value="16285.0" />
+          <attvalue for="7" value="0.024490712609490012" />
+          <attvalue for="8" value="0.11712609477540739" />
+          <attvalue for="9" value="0.005288648506209665" />
+          <attvalue for="10" value="0.009442556000277264" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Paper products" label="Paper products">
+        <attvalues>
+          <attvalue for="0" value="2.5575104000000004" />
+          <attvalue for="1" value="2.187229199999998" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="21343.0" />
+          <attvalue for="4" value="181925.0" />
+          <attvalue for="5" value="53454.0" />
+          <attvalue for="6" value="182902.0" />
+          <attvalue for="7" value="0.012642936360719358" />
+          <attvalue for="8" value="0.12736601757496596" />
+          <attvalue for="9" value="0.02248097766740374" />
+          <attvalue for="10" value="0.02398456326864549" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Printing and related support activities" label="Printing and related support activities">
+        <attvalues>
+          <attvalue for="0" value="2.092086799999999" />
+          <attvalue for="1" value="1.2829562999999997" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="2450.0" />
+          <attvalue for="4" value="68897.0" />
+          <attvalue for="5" value="41837.0" />
+          <attvalue for="6" value="87503.0" />
+          <attvalue for="7" value="0.01809601354615445" />
+          <attvalue for="8" value="0.1209886728106217" />
+          <attvalue for="9" value="0.008908330341558789" />
+          <attvalue for="10" value="0.014292358707304866" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Petroleum and coal products" label="Petroleum and coal products">
+        <attvalues>
+          <attvalue for="0" value="2.4349616000000003" />
+          <attvalue for="1" value="2.5394426999999995" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="204899.0" />
+          <attvalue for="4" value="529737.0" />
+          <attvalue for="5" value="100547.0" />
+          <attvalue for="6" value="527701.0" />
+          <attvalue for="7" value="0.009202297242809578" />
+          <attvalue for="8" value="0.1251000705697235" />
+          <attvalue for="9" value="0.022124572862481835" />
+          <attvalue for="10" value="0.021569901206698997" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Chemical products" label="Chemical products">
+        <attvalues>
+          <attvalue for="0" value="2.2247311" />
+          <attvalue for="1" value="4.3411358" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="174927.0" />
+          <attvalue for="4" value="742021.0" />
+          <attvalue for="5" value="297671.0" />
+          <attvalue for="6" value="720448.0" />
+          <attvalue for="7" value="0.006554066019784982" />
+          <attvalue for="8" value="0.12273661592198483" />
+          <attvalue for="9" value="0.049092262425296" />
+          <attvalue for="10" value="0.03373167860818396" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Plastics and rubber products" label="Plastics and rubber products">
+        <attvalues>
+          <attvalue for="0" value="2.4593146999999997" />
+          <attvalue for="1" value="2.0253672" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="9522.0" />
+          <attvalue for="4" value="233453.0" />
+          <attvalue for="5" value="73262.0" />
+          <attvalue for="6" value="232594.0" />
+          <attvalue for="7" value="0.0106060726331471" />
+          <attvalue for="8" value="0.12593743690686018" />
+          <attvalue for="9" value="0.02160957813572069" />
+          <attvalue for="10" value="0.02588291388736395" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Wholesale trade" label="Wholesale trade">
+        <attvalues>
+          <attvalue for="0" value="1.779568400000001" />
+          <attvalue for="1" value="5.625559599999999" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="1095613.0" />
+          <attvalue for="4" value="2034923.0" />
+          <attvalue for="5" value="1161533.0" />
+          <attvalue for="6" value="2035949.0" />
+          <attvalue for="7" value="0.005049451808355158" />
+          <attvalue for="8" value="0.11657615668460268" />
+          <attvalue for="9" value="0.053444865206097376" />
+          <attvalue for="10" value="0.02733954329421682" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Motor vehicle and parts dealers" label="Motor vehicle and parts dealers">
+        <attvalues>
+          <attvalue for="0" value="1.6702354000000001" />
+          <attvalue for="1" value="1.0950749" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="279285.0" />
+          <attvalue for="4" value="301799.0" />
+          <attvalue for="5" value="192094.0" />
+          <attvalue for="6" value="301799.0" />
+          <attvalue for="7" value="0.01798931549525396" />
+          <attvalue for="8" value="0.11516325828198108" />
+          <attvalue for="9" value="0.004675962283074536" />
+          <attvalue for="10" value="0.00798263254918593" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Food and beverage stores" label="Food and beverage stores">
+        <attvalues>
+          <attvalue for="0" value="1.6752797" />
+          <attvalue for="1" value="1.0067220000000006" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="234518.0" />
+          <attvalue for="4" value="236806.0" />
+          <attvalue for="5" value="149944.0" />
+          <attvalue for="6" value="231619.0" />
+          <attvalue for="7" value="0.026248259070025596" />
+          <attvalue for="8" value="0.11527493923622549" />
+          <attvalue for="9" value="0.003818987578011907" />
+          <attvalue for="10" value="0.00774445121344803" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="General merchandise stores" label="General merchandise stores">
+        <attvalues>
+          <attvalue for="0" value="1.6430937" />
+          <attvalue for="1" value="1.0193695" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="222033.0" />
+          <attvalue for="4" value="227348.0" />
+          <attvalue for="5" value="148620.0" />
+          <attvalue for="6" value="227348.0" />
+          <attvalue for="7" value="0.023637573001735537" />
+          <attvalue for="8" value="0.1148136095279606" />
+          <attvalue for="9" value="0.0037039318413235565" />
+          <attvalue for="10" value="0.007304877051787288" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Other retail" label="Other retail">
+        <attvalues>
+          <attvalue for="0" value="1.7078386999999993" />
+          <attvalue for="1" value="1.3034455999999999" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="884751.0" />
+          <attvalue for="4" value="1002910.0" />
+          <attvalue for="5" value="625594.0" />
+          <attvalue for="6" value="1002907.0" />
+          <attvalue for="7" value="0.011805822537087994" />
+          <attvalue for="8" value="0.11567600051702864" />
+          <attvalue for="9" value="0.006802379486647224" />
+          <attvalue for="10" value="0.00937475158841342" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Air transportation" label="Air transportation">
+        <attvalues>
+          <attvalue for="0" value="1.8782229000000004" />
+          <attvalue for="1" value="1.4164419" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="129936.0" />
+          <attvalue for="4" value="231562.0" />
+          <attvalue for="5" value="126703.0" />
+          <attvalue for="6" value="233827.0" />
+          <attvalue for="7" value="0.012171979822030514" />
+          <attvalue for="8" value="0.11792402984859458" />
+          <attvalue for="9" value="0.00776408179867916" />
+          <attvalue for="10" value="0.009850419756090115" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Rail transportation" label="Rail transportation">
+        <attvalues>
+          <attvalue for="0" value="1.8522127" />
+          <attvalue for="1" value="1.3434987999999992" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="26486.0" />
+          <attvalue for="4" value="78668.0" />
+          <attvalue for="5" value="43405.0" />
+          <attvalue for="6" value="78543.0" />
+          <attvalue for="7" value="0.012837620896724505" />
+          <attvalue for="8" value="0.11758576100502215" />
+          <attvalue for="9" value="0.008273905960733765" />
+          <attvalue for="10" value="0.010628035893614636" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Water transportation" label="Water transportation">
+        <attvalues>
+          <attvalue for="0" value="2.4581581" />
+          <attvalue for="1" value="1.0550828000000005" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="42482.0" />
+          <attvalue for="4" value="53010.0" />
+          <attvalue for="5" value="12034.0" />
+          <attvalue for="6" value="52612.0" />
+          <attvalue for="7" value="0.03403055936940929" />
+          <attvalue for="8" value="0.1255461302994085" />
+          <attvalue for="9" value="0.008182755895501163" />
+          <attvalue for="10" value="0.015915105269698502" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Truck transportation" label="Truck transportation">
+        <attvalues>
+          <attvalue for="0" value="2.0288494999999998" />
+          <attvalue for="1" value="2.1129331999999996" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="145539.0" />
+          <attvalue for="4" value="339147.0" />
+          <attvalue for="5" value="169971.0" />
+          <attvalue for="6" value="359213.0" />
+          <attvalue for="7" value="0.009124255060330351" />
+          <attvalue for="8" value="0.11996621306381716" />
+          <attvalue for="9" value="0.016879870349333838" />
+          <attvalue for="10" value="0.01517152043739816" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Transit and ground passenger transportation" label="Transit and ground passenger transportation">
+        <attvalues>
+          <attvalue for="0" value="1.8346672000000002" />
+          <attvalue for="1" value="1.1197019000000001" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="47460.0" />
+          <attvalue for="4" value="95611.0" />
+          <attvalue for="5" value="43447.0" />
+          <attvalue for="6" value="78338.0" />
+          <attvalue for="7" value="0.01742750716954448" />
+          <attvalue for="8" value="0.11732779480918942" />
+          <attvalue for="9" value="0.005773210948138968" />
+          <attvalue for="10" value="0.010241677573854788" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Pipeline transportation" label="Pipeline transportation">
+        <attvalues>
+          <attvalue for="0" value="1.2700384000000002" />
+          <attvalue for="1" value="1.2394492999999998" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="9768.0" />
+          <attvalue for="4" value="50196.0" />
+          <attvalue for="5" value="43140.0" />
+          <attvalue for="6" value="50196.0" />
+          <attvalue for="7" value="0.009049955045495498" />
+          <attvalue for="8" value="0.10995275449053155" />
+          <attvalue for="9" value="0.003906552272611564" />
+          <attvalue for="10" value="0.004132482234762112" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Other transportation and support activities" label="Other transportation and support activities">
+        <attvalues>
+          <attvalue for="0" value="1.9307875" />
+          <attvalue for="1" value="2.1730746" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="31269.0" />
+          <attvalue for="4" value="268413.0" />
+          <attvalue for="5" value="125572.0" />
+          <attvalue for="6" value="239797.0" />
+          <attvalue for="7" value="0.008338430996680088" />
+          <attvalue for="8" value="0.11867649824650227" />
+          <attvalue for="9" value="0.015213910854950956" />
+          <attvalue for="10" value="0.013871922819204602" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Warehousing and storage" label="Warehousing and storage">
+        <attvalues>
+          <attvalue for="0" value="1.9562785999999999" />
+          <attvalue for="1" value="1.6032741" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="417.0" />
+          <attvalue for="4" value="128619.0" />
+          <attvalue for="5" value="65742.0" />
+          <attvalue for="6" value="128619.0" />
+          <attvalue for="7" value="0.010449504833525799" />
+          <attvalue for="8" value="0.11900977183296936" />
+          <attvalue for="9" value="0.010798645290277322" />
+          <attvalue for="10" value="0.012879879129788939" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Publishing industries, except internet (includes software)" label="Publishing industries, except internet (includes software)">
+        <attvalues>
+          <attvalue for="0" value="1.7036541" />
+          <attvalue for="1" value="1.4033612000000002" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="232261.0" />
+          <attvalue for="4" value="309540.0" />
+          <attvalue for="5" value="211121.0" />
+          <attvalue for="6" value="353845.0" />
+          <attvalue for="7" value="0.011323037813043352" />
+          <attvalue for="8" value="0.11552173750307661" />
+          <attvalue for="9" value="0.006540565571750333" />
+          <attvalue for="10" value="0.008454543475721875" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Motion picture and sound recording industries" label="Motion picture and sound recording industries">
+        <attvalues>
+          <attvalue for="0" value="1.6027924000000011" />
+          <attvalue for="1" value="1.3556642000000005" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="74726.0" />
+          <attvalue for="4" value="150104.0" />
+          <attvalue for="5" value="96328.0" />
+          <attvalue for="6" value="149089.0" />
+          <attvalue for="7" value="0.013539019466230538" />
+          <attvalue for="8" value="0.11417188363625594" />
+          <attvalue for="9" value="0.004145130062296225" />
+          <attvalue for="10" value="0.005376104788509887" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Broadcasting and telecommunications" label="Broadcasting and telecommunications">
+        <attvalues>
+          <attvalue for="0" value="1.8502910999999997" />
+          <attvalue for="1" value="2.2190476" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="399673.0" />
+          <attvalue for="4" value="733490.0" />
+          <attvalue for="5" value="438527.0" />
+          <attvalue for="6" value="834589.0" />
+          <attvalue for="7" value="0.008144616491409394" />
+          <attvalue for="8" value="0.1174640611937713" />
+          <attvalue for="9" value="0.013779024796856089" />
+          <attvalue for="10" value="0.01194201263642239" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Data processing, internet publishing, and other information services" label="Data processing, internet publishing, and other information services">
+        <attvalues>
+          <attvalue for="0" value="1.7040909999999998" />
+          <attvalue for="1" value="1.9546539999999997" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="95614.0" />
+          <attvalue for="4" value="315632.0" />
+          <attvalue for="5" value="240590.0" />
+          <attvalue for="6" value="400219.0" />
+          <attvalue for="7" value="0.007449681489765719" />
+          <attvalue for="8" value="0.1155487968463301" />
+          <attvalue for="9" value="0.011552344152580562" />
+          <attvalue for="10" value="0.010368861786742211" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Federal Reserve banks, credit intermediation, and related activities" label="Federal Reserve banks, credit intermediation, and related activities">
+        <attvalues>
+          <attvalue for="0" value="1.6814877999999998" />
+          <attvalue for="1" value="3.6221162000000002" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="332109.0" />
+          <attvalue for="4" value="980315.0" />
+          <attvalue for="5" value="648003.0" />
+          <attvalue for="6" value="1058275.0" />
+          <attvalue for="7" value="0.0051248904054761995" />
+          <attvalue for="8" value="0.11523171722214998" />
+          <attvalue for="9" value="0.02568927335218798" />
+          <attvalue for="10" value="0.015489652889015887" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Securities, commodity contracts, and investments" label="Securities, commodity contracts, and investments">
+        <attvalues>
+          <attvalue for="0" value="1.8366047999999995" />
+          <attvalue for="1" value="2.3008479000000004" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="297047.0" />
+          <attvalue for="4" value="551969.0" />
+          <attvalue for="5" value="282689.0" />
+          <attvalue for="6" value="548702.0" />
+          <attvalue for="7" value="0.006860531976143549" />
+          <attvalue for="8" value="0.1172216574263339" />
+          <attvalue for="9" value="0.01578799980550887" />
+          <attvalue for="10" value="0.012981135680956513" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Insurance carriers and related activities" label="Insurance carriers and related activities">
+        <attvalues>
+          <attvalue for="0" value="1.8323820999999998" />
+          <attvalue for="1" value="3.6874673" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="370460.0" />
+          <attvalue for="4" value="1044369.0" />
+          <attvalue for="5" value="563475.0" />
+          <attvalue for="6" value="1037802.0" />
+          <attvalue for="7" value="0.004956658620133838" />
+          <attvalue for="8" value="0.1172296165367223" />
+          <attvalue for="9" value="0.02972885242818296" />
+          <attvalue for="10" value="0.01963553235364628" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Funds, trusts, and other financial vehicles" label="Funds, trusts, and other financial vehicles">
+        <attvalues>
+          <attvalue for="0" value="2.675163699999999" />
+          <attvalue for="1" value="1.0782500000000004" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="170526.0" />
+          <attvalue for="4" value="186494.0" />
+          <attvalue for="5" value="18725.0" />
+          <attvalue for="6" value="186494.0" />
+          <attvalue for="7" value="0.037833168447804474" />
+          <attvalue for="8" value="0.12821143167350188" />
+          <attvalue for="9" value="0.008140010154606074" />
+          <attvalue for="10" value="0.015487748363072297" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Housing" label="Housing">
+        <attvalues>
+          <attvalue for="0" value="1.2119821" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="2020853.0" />
+          <attvalue for="4" value="2020853.0" />
+          <attvalue for="5" value="1774848.0" />
+          <attvalue for="6" value="2013165.0" />
+          <attvalue for="7" value="0.01837425800591911" />
+          <attvalue for="8" value="0.10915134408105957" />
+          <attvalue for="9" value="0.0010544509195681757" />
+          <attvalue for="10" value="0.00216547205353417" />
+          <attvalue for="11" value="2" />
+        </attvalues>
+      </node>
+      <node id="Other real estate" label="Other real estate">
+        <attvalues>
+          <attvalue for="0" value="2.1084316" />
+          <attvalue for="1" value="4.770689599999999" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="172117.0" />
+          <attvalue for="4" value="1291178.0" />
+          <attvalue for="5" value="518222.0" />
+          <attvalue for="6" value="1266452.0" />
+          <attvalue for="7" value="0.006319351085947429" />
+          <attvalue for="8" value="0.1209213067529779" />
+          <attvalue for="9" value="0.03662115913599521" />
+          <attvalue for="10" value="0.024260564295995806" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Rental and leasing services and lessors of intangible assets" label="Rental and leasing services and lessors of intangible assets">
+        <attvalues>
+          <attvalue for="0" value="1.6864816999999996" />
+          <attvalue for="1" value="2.2380237999999997" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="177136.0" />
+          <attvalue for="4" value="441728.0" />
+          <attvalue for="5" value="230479.0" />
+          <attvalue for="6" value="370748.0" />
+          <attvalue for="7" value="0.006294745214101489" />
+          <attvalue for="8" value="0.11535323360890976" />
+          <attvalue for="9" value="0.014482609752837139" />
+          <attvalue for="10" value="0.012122979250026472" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Legal services" label="Legal services">
+        <attvalues>
+          <attvalue for="0" value="1.4536706999999998" />
+          <attvalue for="1" value="1.7982479000000005" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="136783.0" />
+          <attvalue for="4" value="354236.0" />
+          <attvalue for="5" value="266088.0" />
+          <attvalue for="6" value="354350.0" />
+          <attvalue for="7" value="0.006284486909979785" />
+          <attvalue for="8" value="0.11230726226080595" />
+          <attvalue for="9" value="0.009467733693173112" />
+          <attvalue for="10" value="0.007771624449344847" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Computer systems design and related services" label="Computer systems design and related services">
+        <attvalues>
+          <attvalue for="0" value="1.4966464000000004" />
+          <attvalue for="1" value="1.8223015000000002" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="301738.0" />
+          <attvalue for="4" value="529158.0" />
+          <attvalue for="5" value="380103.0" />
+          <attvalue for="6" value="526362.0" />
+          <attvalue for="7" value="0.006692415153209353" />
+          <attvalue for="8" value="0.11286519677721119" />
+          <attvalue for="9" value="0.009532239966273611" />
+          <attvalue for="10" value="0.00811838825373743" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Miscellaneous professional, scientific, and technical services" label="Miscellaneous professional, scientific, and technical services">
+        <attvalues>
+          <attvalue for="0" value="1.6454971" />
+          <attvalue for="1" value="4.5809454999999994" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="779655.0" />
+          <attvalue for="4" value="1980870.0" />
+          <attvalue for="5" value="1094452.0" />
+          <attvalue for="6" value="1690259.0" />
+          <attvalue for="7" value="0.004797527527745066" />
+          <attvalue for="8" value="0.11483345144482283" />
+          <attvalue for="9" value="0.03403138402741693" />
+          <attvalue for="10" value="0.018990281529243806" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Management of companies and enterprises" label="Management of companies and enterprises">
+        <attvalues>
+          <attvalue for="0" value="1.6353841000000005" />
+          <attvalue for="1" value="3.1727934" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="4296.0" />
+          <attvalue for="4" value="551870.0" />
+          <attvalue for="5" value="354746.0" />
+          <attvalue for="6" value="551870.0" />
+          <attvalue for="7" value="0.005094713659113523" />
+          <attvalue for="8" value="0.11465633844452748" />
+          <attvalue for="9" value="0.023705088298901618" />
+          <attvalue for="10" value="0.014796580804930277" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Administrative and support services" label="Administrative and support services">
+        <attvalues>
+          <attvalue for="0" value="1.7633274999999995" />
+          <attvalue for="1" value="4.495632200000001" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="64985.0" />
+          <attvalue for="4" value="900103.0" />
+          <attvalue for="5" value="549321.0" />
+          <attvalue for="6" value="938838.0" />
+          <attvalue for="7" value="0.005403941215327663" />
+          <attvalue for="8" value="0.11638886924395264" />
+          <attvalue for="9" value="0.034045222320799866" />
+          <attvalue for="10" value="0.019780344995178296" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Waste management and remediation services" label="Waste management and remediation services">
+        <attvalues>
+          <attvalue for="0" value="2.0612630999999997" />
+          <attvalue for="1" value="1.4323058000000004" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="28257.0" />
+          <attvalue for="4" value="133156.0" />
+          <attvalue for="5" value="52515.0" />
+          <attvalue for="6" value="114760.0" />
+          <attvalue for="7" value="0.014477475831299937" />
+          <attvalue for="8" value="0.12043394372181347" />
+          <attvalue for="9" value="0.009704799058012257" />
+          <attvalue for="10" value="0.013171691875996107" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Educational services" label="Educational services">
+        <attvalues>
+          <attvalue for="0" value="1.5886083000000002" />
+          <attvalue for="1" value="1.0376372999999999" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="361054.0" />
+          <attvalue for="4" value="381015.0" />
+          <attvalue for="5" value="196785.0" />
+          <attvalue for="6" value="282009.0" />
+          <attvalue for="7" value="0.022143552889553286" />
+          <attvalue for="8" value="0.1141574809491748" />
+          <attvalue for="9" value="0.0035007390188784" />
+          <attvalue for="10" value="0.006785074817344583" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Ambulatory health care services" label="Ambulatory health care services">
+        <attvalues>
+          <attvalue for="0" value="1.6311638999999998" />
+          <attvalue for="1" value="1.0352626999999999" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="1051555.0" />
+          <attvalue for="4" value="1084692.0" />
+          <attvalue for="5" value="703224.0" />
+          <attvalue for="6" value="1063238.0" />
+          <attvalue for="7" value="0.023115959462619892" />
+          <attvalue for="8" value="0.11466724714372" />
+          <attvalue for="9" value="0.003951347809046508" />
+          <attvalue for="10" value="0.007788257790558186" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Hospitals" label="Hospitals">
+        <attvalues>
+          <attvalue for="0" value="1.8071456000000004" />
+          <attvalue for="1" value="1.0156737000000002" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="1037573.0" />
+          <attvalue for="4" value="1053801.0" />
+          <attvalue for="5" value="476777.0" />
+          <attvalue for="6" value="834099.0" />
+          <attvalue for="7" value="0.03135544341344881" />
+          <attvalue for="8" value="0.11699453216404138" />
+          <attvalue for="9" value="0.00472131980797555" />
+          <attvalue for="10" value="0.009546327819869554" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Nursing and residential care facilities" label="Nursing and residential care facilities">
+        <attvalues>
+          <attvalue for="0" value="1.7791634" />
+          <attvalue for="1" value="1.0072234000000002" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="241790.0" />
+          <attvalue for="4" value="244257.0" />
+          <attvalue for="5" value="145997.0" />
+          <attvalue for="6" value="242308.0" />
+          <attvalue for="7" value="0.027738905623188065" />
+          <attvalue for="8" value="0.11667799355083641" />
+          <attvalue for="9" value="0.004647360401791163" />
+          <attvalue for="10" value="0.00947115410171479" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Social assistance" label="Social assistance">
+        <attvalues>
+          <attvalue for="0" value="1.8742403999999997" />
+          <attvalue for="1" value="1.0009479000000001" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="225279.0" />
+          <attvalue for="4" value="226688.0" />
+          <attvalue for="5" value="130781.0" />
+          <attvalue for="6" value="228159.0" />
+          <attvalue for="7" value="0.03307829634189758" />
+          <attvalue for="8" value="0.11802314545030372" />
+          <attvalue for="9" value="0.005051665305676539" />
+          <attvalue for="10" value="0.010363940278203062" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Performing arts, spectator sports, museums, and related activities" label="Performing arts, spectator sports, museums, and related activities">
+        <attvalues>
+          <attvalue for="0" value="1.7070327" />
+          <attvalue for="1" value="1.4368988" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="92671.0" />
+          <attvalue for="4" value="186034.0" />
+          <attvalue for="5" value="111735.0" />
+          <attvalue for="6" value="183987.0" />
+          <attvalue for="7" value="0.011971121534866049" />
+          <attvalue for="8" value="0.11560457208748298" />
+          <attvalue for="9" value="0.0062109758631164426" />
+          <attvalue for="10" value="0.008014197519825437" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Amusements, gambling, and recreation industries" label="Amusements, gambling, and recreation industries">
+        <attvalues>
+          <attvalue for="0" value="1.7342661000000001" />
+          <attvalue for="1" value="1.0176311999999998" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="210216.0" />
+          <attvalue for="4" value="216307.0" />
+          <attvalue for="5" value="105774.0" />
+          <attvalue for="6" value="169888.0" />
+          <attvalue for="7" value="0.026249367210830713" />
+          <attvalue for="8" value="0.11607867644681104" />
+          <attvalue for="9" value="0.00437119315764286" />
+          <attvalue for="10" value="0.008737845255594144" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Accommodation" label="Accommodation">
+        <attvalues>
+          <attvalue for="0" value="1.7146333999999996" />
+          <attvalue for="1" value="1.2768949" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="163295.0" />
+          <attvalue for="4" value="236913.0" />
+          <attvalue for="5" value="147565.0" />
+          <attvalue for="6" value="236085.0" />
+          <attvalue for="7" value="0.01356731860331169" />
+          <attvalue for="8" value="0.11580765020135252" />
+          <attvalue for="9" value="0.0060302530369796305" />
+          <attvalue for="10" value="0.00841671653334433" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Food services and drinking places" label="Food services and drinking places">
+        <attvalues>
+          <attvalue for="0" value="1.8988192999999998" />
+          <attvalue for="1" value="1.7464421999999997" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="734558.0" />
+          <attvalue for="4" value="946550.0" />
+          <attvalue for="5" value="515893.0" />
+          <attvalue for="6" value="944987.0" />
+          <attvalue for="7" value="0.009899862708748196" />
+          <attvalue for="8" value="0.1183021320181466" />
+          <attvalue for="9" value="0.010951719851254288" />
+          <attvalue for="10" value="0.012345035541299008" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Other services, except government" label="Other services, except government">
+        <attvalues>
+          <attvalue for="0" value="1.6894087999999998" />
+          <attvalue for="1" value="1.8726364000000002" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="608598.0" />
+          <attvalue for="4" value="847996.0" />
+          <attvalue for="5" value="546505.0" />
+          <attvalue for="6" value="843384.0" />
+          <attvalue for="7" value="0.007865915414725411" />
+          <attvalue for="8" value="0.11551032152187282" />
+          <attvalue for="9" value="0.011416181875833766" />
+          <attvalue for="10" value="0.010987819884927363" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="Federal general government (defense)" label="Federal general government (defense)">
+        <attvalues>
+          <attvalue for="0" value="1.693282" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="599358.0" />
+          <attvalue for="4" value="599358.0" />
+          <attvalue for="5" value="386025.0" />
+          <attvalue for="6" value="599358.0" />
+          <attvalue for="7" value="0.03291749665495904" />
+          <attvalue for="8" value="0.11556395258552851" />
+          <attvalue for="9" value="0.003570794482957936" />
+          <attvalue for="10" value="0.007333158441291931" />
+          <attvalue for="11" value="3" />
+        </attvalues>
+      </node>
+      <node id="Federal general government (nondefense)" label="Federal general government (nondefense)">
+        <attvalues>
+          <attvalue for="0" value="1.4932934999999998" />
+          <attvalue for="1" value="1.6384796000000001" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="379143.0" />
+          <attvalue for="4" value="379143.0" />
+          <attvalue for="5" value="279761.0" />
+          <attvalue for="6" value="382690.0" />
+          <attvalue for="7" value="0.008131660075976401" />
+          <attvalue for="8" value="0.1128482523295229" />
+          <attvalue for="9" value="0.007987240200115231" />
+          <attvalue for="10" value="0.007130276674308147" />
+          <attvalue for="11" value="0" />
+        </attvalues>
+      </node>
+      <node id="Federal government enterprises" label="Federal government enterprises">
+        <attvalues>
+          <attvalue for="0" value="1.6663776000000001" />
+          <attvalue for="1" value="1.3114957000000003" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="7335.0" />
+          <attvalue for="4" value="70797.0" />
+          <attvalue for="5" value="61206.0" />
+          <attvalue for="6" value="91627.0" />
+          <attvalue for="7" value="0.012855108154989489" />
+          <attvalue for="8" value="0.11523758296355673" />
+          <attvalue for="9" value="0.006389728119657391" />
+          <attvalue for="10" value="0.00839262389652747" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="State and local general government" label="State and local general government">
+        <attvalues>
+          <attvalue for="0" value="1.623985" />
+          <attvalue for="1" value="1.3351119999999999" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="1737213.0" />
+          <attvalue for="4" value="1737213.0" />
+          <attvalue for="5" value="1438612.0" />
+          <attvalue for="6" value="2109385.0" />
+          <attvalue for="7" value="0.012175921274726208" />
+          <attvalue for="8" value="0.11463350066678897" />
+          <attvalue for="9" value="0.007175012605085743" />
+          <attvalue for="10" value="0.00811471582057864" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+      <node id="State and local government enterprises" label="State and local government enterprises">
+        <attvalues>
+          <attvalue for="0" value="2.1270852" />
+          <attvalue for="1" value="1.6756335" />
+          <attvalue for="2" value="2017-01-01" />
+          <attvalue for="3" value="72509.0" />
+          <attvalue for="4" value="107059.0" />
+          <attvalue for="5" value="144525.0" />
+          <attvalue for="6" value="354249.0" />
+          <attvalue for="7" value="0.011958813693628672" />
+          <attvalue for="8" value="0.1212331730415055" />
+          <attvalue for="9" value="0.01200355064200923" />
+          <attvalue for="10" value="0.01438124458786087" />
+          <attvalue for="11" value="1" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Farms" target="Hospitals" id="58" weight="0.0056395" />
+      <edge source="Forestry, fishing, and related activities" target="Hospitals" id="129" weight="0.0011657" />
+      <edge source="Oil and gas extraction" target="Hospitals" id="200" weight="0.006949" />
+      <edge source="Mining, except oil and gas" target="Hospitals" id="271" weight="0.0020515" />
+      <edge source="Support activities for mining" target="Hospitals" id="342" weight="0.0004077" />
+      <edge source="Utilities" target="Hospitals" id="413" weight="0.0157137" />
+      <edge source="Construction" target="Hospitals" id="484" weight="0.0082922" />
+      <edge source="Wood products" target="Hospitals" id="555" weight="0.0027527" />
+      <edge source="Nonmetallic mineral products" target="Hospitals" id="626" weight="0.0044281" />
+      <edge source="Primary metals" target="Hospitals" id="697" weight="0.006754" />
+      <edge source="Fabricated metal products" target="Hospitals" id="768" weight="0.008547" />
+      <edge source="Machinery" target="Hospitals" id="839" weight="0.0039656" />
+      <edge source="Computer and electronic products" target="Hospitals" id="910" weight="0.005492" />
+      <edge source="Electrical equipment, appliances, and components" target="Hospitals" id="981" weight="0.0027243" />
+      <edge source="Motor vehicles, bodies and trailers, and parts" target="Hospitals" id="1052" weight="0.0075967" />
+      <edge source="Other transportation equipment" target="Hospitals" id="1123" weight="0.0003944" />
+      <edge source="Furniture and related products" target="Hospitals" id="1194" weight="0.0004321" />
+      <edge source="Miscellaneous manufacturing" target="Hospitals" id="1265" weight="0.030425" />
+      <edge source="Food and beverage and tobacco products" target="Hospitals" id="1336" weight="0.0141583" />
+      <edge source="Textile mills and textile product mills" target="Hospitals" id="1407" weight="0.0018765" />
+      <edge source="Apparel and leather and allied products" target="Hospitals" id="1478" weight="0.0003161" />
+      <edge source="Paper products" target="Hospitals" id="1549" weight="0.0073505" />
+      <edge source="Printing and related support activities" target="Hospitals" id="1620" weight="0.0054436" />
+      <edge source="Petroleum and coal products" target="Hospitals" id="1691" weight="0.009246" />
+      <edge source="Chemical products" target="Hospitals" id="1762" weight="0.0449757" />
+      <edge source="Plastics and rubber products" target="Hospitals" id="1833" weight="0.0092896" />
+      <edge source="Wholesale trade" target="Hospitals" id="1904" weight="0.0454892" />
+      <edge source="Motor vehicle and parts dealers" target="Hospitals" id="1975" weight="0.0005597" />
+      <edge source="Food and beverage stores" target="Hospitals" id="2046" weight="5.73e-05" />
+      <edge source="General merchandise stores" target="Hospitals" id="2117" weight="0.0001258" />
+      <edge source="Other retail" target="Hospitals" id="2188" weight="0.0017065" />
+      <edge source="Air transportation" target="Hospitals" id="2259" weight="0.0039599" />
+      <edge source="Rail transportation" target="Hospitals" id="2330" weight="0.0016345" />
+      <edge source="Water transportation" target="Hospitals" id="2401" weight="0.0003286" />
+      <edge source="Truck transportation" target="Hospitals" id="2472" weight="0.0067575" />
+      <edge source="Transit and ground passenger transportation" target="Hospitals" id="2543" weight="0.0028675" />
+      <edge source="Pipeline transportation" target="Hospitals" id="2614" weight="0.0009665" />
+      <edge source="Other transportation and support activities" target="Hospitals" id="2685" weight="0.0079765" />
+      <edge source="Warehousing and storage" target="Hospitals" id="2756" weight="0.0042488" />
+      <edge source="Publishing industries, except internet (includes software)" target="Hospitals" id="2827" weight="0.0048416" />
+      <edge source="Motion picture and sound recording industries" target="Hospitals" id="2898" weight="0.0010307" />
+      <edge source="Broadcasting and telecommunications" target="Hospitals" id="2969" weight="0.0127708" />
+      <edge source="Data processing, internet publishing, and other information services" target="Hospitals" id="3040" weight="0.0124061" />
+      <edge source="Federal Reserve banks, credit intermediation, and related activities" target="Hospitals" id="3111" weight="0.0266202" />
+      <edge source="Securities, commodity contracts, and investments" target="Hospitals" id="3182" weight="0.0111081" />
+      <edge source="Insurance carriers and related activities" target="Hospitals" id="3253" weight="0.0399626" />
+      <edge source="Funds, trusts, and other financial vehicles" target="Hospitals" id="3324" weight="0.0002009" />
+      <edge source="Other real estate" target="Hospitals" id="3396" weight="0.1052539" />
+      <edge source="Rental and leasing services and lessors of intangible assets" target="Hospitals" id="3467" weight="0.0093091" />
+      <edge source="Legal services" target="Hospitals" id="3538" weight="0.0250631" />
+      <edge source="Computer systems design and related services" target="Hospitals" id="3609" weight="0.0104341" />
+      <edge source="Miscellaneous professional, scientific, and technical services" target="Hospitals" id="3680" weight="0.0609447" />
+      <edge source="Management of companies and enterprises" target="Hospitals" id="3751" weight="0.0263792" />
+      <edge source="Administrative and support services" target="Hospitals" id="3822" weight="0.0739719" />
+      <edge source="Waste management and remediation services" target="Hospitals" id="3893" weight="0.0054304" />
+      <edge source="Educational services" target="Hospitals" id="3964" weight="0.0001432" />
+      <edge source="Ambulatory health care services" target="Hospitals" id="4035" weight="0.0105496" />
+      <edge source="Hospitals" target="Hospitals" id="4101" weight="1.0156204" />
+      <edge source="Nursing and residential care facilities" target="Hospitals" id="4171" weight="1.45e-05" />
+      <edge source="Social assistance" target="Hospitals" id="4242" weight="4.2e-06" />
+      <edge source="Performing arts, spectator sports, museums, and related activities" target="Hospitals" id="4313" weight="0.0030935" />
+      <edge source="Amusements, gambling, and recreation industries" target="Hospitals" id="4384" weight="0.000135" />
+      <edge source="Accommodation" target="Hospitals" id="4455" weight="0.0031154" />
+      <edge source="Food services and drinking places" target="Hospitals" id="4526" weight="0.0228843" />
+      <edge source="Other services, except government" target="Hospitals" id="4597" weight="0.0194491" />
+      <edge source="Federal general government (nondefense)" target="Hospitals" id="4669" weight="0.0029438" />
+      <edge source="Federal government enterprises" target="Hospitals" id="4740" weight="0.0047487" />
+      <edge source="State and local general government" target="Hospitals" id="4811" weight="0.0061017" />
+      <edge source="State and local government enterprises" target="Hospitals" id="4882" weight="0.009549" />
+    </edges>
+  </graph>
+</gexf>
